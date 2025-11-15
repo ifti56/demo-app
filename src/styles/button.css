@@ -1,0 +1,11 @@
+.dashboard-btn.disabled {
+    background: #999;
+    color: #444;
+    cursor: not-allowed;
+}
+
+.dashboard-btn {
+    padding: 10px 16px;
+    border-radius: 8px;
+    border: none;
+}
