@@ -7,3 +7,4 @@ export default function UserCard({ user }) {
         </div>
     );
 }
+            <p className="role">3rd line added</p>
